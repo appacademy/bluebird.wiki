@@ -1,7 +1,7 @@
 # API Endpoints
 
 ## `users`
-+ `GET /api/users` - returns the user information needed for relevant chirp
++ `GET /api/users` - returns the user information for the User Search feature
 + `POST /api/users` - sign up
 
 ## `chirps`
