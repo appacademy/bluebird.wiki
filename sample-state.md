@@ -1,6 +1,6 @@
 # Sample State
 
-```
+```js
 {
   chirps: {
     1: {
