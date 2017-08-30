@@ -5,6 +5,7 @@
 id:integer
 username:string
 email:string
+img_url:string
 ```
 
 ## `chirps`
