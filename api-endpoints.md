@@ -15,4 +15,4 @@
 + `POST /api/likes` - like a chirp
 + `DELETE /api/likes` - unlike a chirp
 
-Note: likes does not include a `GET` because that information will be included in `GET /api/chirps`. See [Sample State](sample-state).
+Note: likes does not include a `GET` because these routes will render `GET /api/chirps/:id`. See [Sample State](sample-state).
