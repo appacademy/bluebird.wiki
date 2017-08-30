@@ -8,19 +8,19 @@
     + `Footer`
 
 ## Chirps
-+ `ChirpsIndexContainer` / `ProfileIndexContainer`
-  + `ChirpsIndex`
-    + `ChirpsIndexItem`
-+ `ChirpsShowContainer`
-  + `ChirpsShow`
-+ `ChirpsFormContainer`
-  + `ChirpsForm`
++ `ChirpIndexContainer` / `ProfileIndexContainer`
+  + `ChirpIndex`
+    + `ChirpIndexItem`
++ `ChirpShowContainer`
+  + `ChirpShow`
++ `ChirpFormContainer`
+  + `ChirpForm`
 
 ## Session
 + `SessionFormContainer`
   + `SessionForm`
 
-## Users
+## UsersSearch
 + `UserSearchIndexContainer`
   + `UserSearchIndex`
     + `UserSearchIndexItem`
