@@ -15,7 +15,7 @@
       },
       2: {
         id: 2,
-        body: "bluebirds also like blueberry jam",
+        body: "bluebirds also like blue potatoes",
         author_id: 25,
         username: "blue_toucan",
         img_url: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
