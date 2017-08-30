@@ -6,6 +6,8 @@ id:integer
 username:string
 email:string
 img_url:string
+session_token:string
+password_digest:string
 ```
 
 ## `chirps`
