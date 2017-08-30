@@ -6,6 +6,7 @@
 
 ## `chirps`
 + `GET /api/chirps` - returns relevant tweets (filtered by `data`/`params`)
++ `GET /api/chirps/:id` - returns tweet
 + `POST /api/chirps` - creates a chirp
 + `PATCH /api/chirps/:id` - edit a chirp
 + `DELETE /api/chirps/:id` - remove a chirp
