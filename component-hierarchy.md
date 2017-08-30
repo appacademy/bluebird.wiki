@@ -1,20 +1,20 @@
 # React Component Hierarchy
 
 ## Chirps
-+ ChirpsIndexContainer / ProfileIndexContainer
-  + ChirpsIndex
-    + ChirpsIndexItem
-+ ChirpsShowContainer
-  + ChirpsShow
-+ ChirpsFormContainer
-  + ChirpsForm
++ `ChirpsIndexContainer` / `ProfileIndexContainer`
+  + `ChirpsIndex`
+    + `ChirpsIndexItem`
++ `ChirpsShowContainer`
+  + `ChirpsShow`
++ `ChirpsFormContainer`
+  + `ChirpsForm`
 
 
 ## Session
-+ SessionFormContainer
-  + SessionForm
++ `SessionFormContainer`
+  + `SessionForm`
 
 ## Users
-+ UserSearchIndexContainer
-  + UserSearchIndex
-    + UserSearchIndexItem
++ `UserSearchIndexContainer`
+  + `UserSearchIndex`
+    + `UserSearchIndexItem`
