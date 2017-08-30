@@ -31,17 +31,15 @@
         img_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Blue-capped_Cordon-bleu_RWD.jpg/800px-Blue-capped_Cordon-bleu_RWD.jpg"
       }
     }
-  }
-  ui: {
-    errors: {},
-    loading: {}
   },
   session: {
     currentUser: {
       id: 57,
       username: "blue_hawk",
       img_url: "https://cdn.pixabay.com/photo/2013/12/29/03/47/hawk-234999_960_720.jpg"
-    }
+    },
+    errors: {},
+    loading: {}
   }
 }
 ```
