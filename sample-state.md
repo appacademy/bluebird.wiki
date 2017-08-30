@@ -18,7 +18,7 @@
       current_user_likes: true
     }
   },
-  users: {
+  users: { // make sure not to include all of a bird's info! Other birds definitely don't need to know email, session_token, etc.
     23: {
       id: 23,
       username: "blue_parrot",
