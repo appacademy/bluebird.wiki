@@ -5,8 +5,8 @@
 + `POST /api/users` - sign up
 
 ## `chirps`
-+ `GET /api/chirps` - returns relevant tweets (filtered by `data`/`params`)
-+ `GET /api/chirps/:id` - returns tweet
++ `GET /api/chirps` - returns relevant chirps (filtered by `data`/`params`)
++ `GET /api/chirps/:id` - returns chirp
 + `POST /api/chirps` - creates a chirp
 + `PATCH /api/chirps/:id` - edit a chirp
 + `DELETE /api/chirps/:id` - remove a chirp
