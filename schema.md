@@ -32,6 +32,5 @@ chirp_id:integer
 ```
 
 Indices:
-+ `:chirp_id`
-+ `:user_id`
 + `[:chirp_id, :user_id], unique: true`
++ `:user_id`
