@@ -62,7 +62,7 @@
   },
   search: {
     query: "blue",
-    user_ids: [11, 23, 25]
+    user_ids: [11, 23]
   }
 }
 ```
