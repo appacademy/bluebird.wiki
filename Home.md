@@ -4,7 +4,7 @@ Welcome to the bluebird wiki!
 
 
 + [Schema](schema)
-+ [API Endpoints](api-endpoints)
++ [Routes](routes)
 + [Sample State](sample-state)
 + [Component Hierarchy](component-hierarchy)
 + [Wireframes](wireframes)
