@@ -2,6 +2,8 @@ Welcome to the bluebird wiki!
 
 # Bluebird Proposal
 
+[Bluebird Heroku]() (this link doesn't work :P)
+
 + [MVP list](mvp-list)
 + [Schema](schema)
 + [Routes](routes)
