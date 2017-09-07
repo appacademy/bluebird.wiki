@@ -1,6 +1,6 @@
 # MVP List
 
-Bluebird is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
+Bluebird (Twitter clone) is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
 
 ### 1. New account creation, login, and guest/demo login
 ### 2. A production README
