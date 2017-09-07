@@ -21,8 +21,8 @@
   + Smooth, bug-free navigation
   + Adequate and appropriate seeds to demonstrate the feature
 
-### 7. Follows
-  + Users can follow other users to filter their dashboard
+### 7. Search Users
+  + Users search for other users through text to see their profile
   + Adequate styling
   + Smooth, bug-free navigation
   + Adequate and appropriate seeds to demonstrate the feature
