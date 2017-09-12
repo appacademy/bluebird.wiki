@@ -1,36 +1,37 @@
-# Schema
+# Database Schema
 
 ## `users`
-```
-id:integer
-username:string
-email:string
-img_url:string
-session_token:string
-password_digest:string
-```
-Indices:
-+ `:email, unique: true`
-+ `:session_token, unique: true`
-+ `:username`
-
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `username`        | string    | not null, indexed         |
+| `email`           | string    | not null, indexed, unique |
+| `img_url`         | string    | not null                  |             
+| `password_digest` | string    | not null                  |
+| `session_token`   | string    | not null, indexed, unique |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+  
 ## `chirps`
-```
-id:integer
-body:string
-author_id:integer
-```
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `body`               | string    | not null                       |
+| `author_id`          | integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
 
-Indices:
-+ `:author_id`
-
++ `author_id` references `users`  
+  
 ## `likes`
-```
-id:integer
-user_id:integer
-chirp_id:integer
-```
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `user_id`         | integer   | not null, indexed, foreign key |
+| `chirp_id`        | integer   | not null, indexed, foreign key |             
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
 
-Indices:
-+ `[:chirp_id, :user_id], unique: true`
-+ `:user_id`
++ `user_id` references `users`  
++ `chirp_id` references `chirps`
++ index on `[:chirp_id, :user_id], unique: true`
