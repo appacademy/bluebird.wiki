@@ -10,30 +10,30 @@
 ## Chirps
 + `ChirpIndexContainer` + `ChirpIndex`
   + Route: `/#/dashboard`
-  + State: `chirps`
+  + State: `chirps`, `users`
   + Components:
       + `ChirpIndexItem`
-        + State: `chirps[:id]`
+        + State: `chirps[:id]`, `users[:id]`
 
 + `ProfileIndexContainer` + `ChirpIndex`
   + Route: `/#/users/:userId`
-  + State: `chirps`
+  + State: `chirps`, `users`
   + Components:
     + `ChirpIndexItem`
-      + State: `chirps[:id]`
+      + State: `chirps[:id]`, `users[:id]`
 
 + `ChirpShowContainer` + `ChirpShow`
   + Route: `/#/chirps/:chirpId`
-  + State: `chirps[:id]`
+  + State: `chirps[:id]`, `users[:id]`
 
 + `ChirpFormContainer` + `ChirpForm`
   + Route: `/#/chirps/new`
-  + State: none
+  + State:`errors.chirpForm`
 
 ## Session
 + `SessionFormContainer` + `SessionForm`
   + Route: `/#/login` and `/#/signup`
-  + State: none
+  + State: `errors.login`
 
 ## UsersSearch
 + `UserSearchIndexContainer` + `UserSearchIndex`
@@ -41,4 +41,4 @@
   + State: none
   + Components:
     + `UserSearchIndexItem`
-    + State: none
+    + State: none (will be made with separate ajax)
