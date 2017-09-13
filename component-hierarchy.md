@@ -8,19 +8,37 @@
     + `Footer`
 
 ## Chirps
-+ `ChirpIndexContainer` / `ProfileIndexContainer`
-  + `ChirpIndex`
++ `ChirpIndexContainer` + `ChirpIndex`
+  + Route: `/#/dashboard`
+  + State: `chirps`
+  + Components:
+      + `ChirpIndexItem`
+        + State: `chirps[:id]`
+
++ `ProfileIndexContainer` + `ChirpIndex`
+  + Route: `/#/users/:userId`
+  + State: `chirps`
+  + Components:
     + `ChirpIndexItem`
-+ `ChirpShowContainer`
-  + `ChirpShow`
-+ `ChirpFormContainer`
-  + `ChirpForm`
+      + State: `chirps[:id]`
+
++ `ChirpShowContainer` + `ChirpShow`
+  + Route: `/#/chirps/:chirpId`
+  + State: `chirps[:id]`
+
++ `ChirpFormContainer` + `ChirpForm`
+  + Route: `/#/chirps/new`
+  + State: none
 
 ## Session
-+ `SessionFormContainer`
-  + `SessionForm`
++ `SessionFormContainer` + `SessionForm`
+  + Route: `/#/login` and `/#/signup`
+  + State: none
 
 ## UsersSearch
-+ `UserSearchIndexContainer`
-  + `UserSearchIndex`
++ `UserSearchIndexContainer` + `UserSearchIndex`
+  + Route: `/#/`
+  + State: none
+  + Components:
     + `UserSearchIndexItem`
+    + State: none
