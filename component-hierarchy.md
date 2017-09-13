@@ -13,18 +13,18 @@
   + State: `chirps`, `users`
   + Components:
       + `ChirpIndexItem`
-        + State: `chirps[:id]`, `users[:id]`
+        + State: `chirps[:id]`, `users[:id]`, `ui`
 
 + `ProfileIndexContainer` + `ChirpIndex`
   + Route: `/#/users/:userId`
   + State: `chirps`, `users`
   + Components:
     + `ChirpIndexItem`
-      + State: `chirps[:id]`, `users[:id]`
+      + State: `chirps[:id]`, `users[:id]`, `ui`
 
 + `ChirpShowContainer` + `ChirpShow`
   + Route: `/#/chirps/:chirpId`
-  + State: `chirps[:id]`, `users[:id]`
+  + State: `chirps[:id]`, `users[:id]`, `ui`
 
 + `ChirpFormContainer` + `ChirpForm`
   + Route: `/#/chirps/new`
@@ -38,7 +38,7 @@
 ## UsersSearch
 + `UserSearchIndexContainer` + `UserSearchIndex`
   + Route: `/#/`
-  + State: none
+  + State: `ui`
   + Components:
     + `UserSearchIndexItem`
     + State: none (will be made with separate ajax)
