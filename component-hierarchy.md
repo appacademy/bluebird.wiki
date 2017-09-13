@@ -1,11 +1,19 @@
 # React Component Hierarchy
 
-## General
+## Functional Component Hierarchy
 + `Root`
   + `App`
     + `NavBar`
-    + `MainPage` (all other Components are rendered inside here)
+    + `MainPage`
     + `Footer`
+
+## NavBar
++ `NavBar`
+  + Components:
+    + `SessionButtonsContainer` + `SessionButtons`
+      + State: `session`
+
+**Note:** All other components are rendered inside of `MainPage`
 
 ## Chirps
 + `ChirpIndexContainer` + `ChirpIndex`
