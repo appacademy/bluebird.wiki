@@ -1,8 +1,8 @@
 Welcome to the bluebird wiki!
 
-# Bluebird Proposal
+# Bluebird Design Documents
 
-[Bluebird Heroku]() (this link doesn't work yet :P)
+[Bluebird Live]()
 
 + [MVP list](mvp-list)
 + [Wireframes](wireframes)
