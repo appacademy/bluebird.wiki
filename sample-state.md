@@ -53,8 +53,10 @@
     chirpForm: ["Chirp body cannot be blank"],
   },
   session: {
+    // NOTE: This user is not stored in the users slice as well
+    // If it is there, we only need an ID here
+    // For example: `currentUser: 57`
     currentUser: {
-      // NOTE: This user is not stored in the users slice as well. If it is there, we only need an ID here
       id: 57,
       username: "blue_hawk",
       img_url: "https://cdn.pixabay.com/photo/2013/12/29/03/47/hawk-234999_960_720.jpg"
