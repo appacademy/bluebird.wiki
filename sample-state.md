@@ -54,8 +54,8 @@
   },
   session: {
     // NOTE: This user is not stored in the users slice as well
-    // If it is there, we only need an ID here
-    // For example: `currentUser: 57`
+    // If we do want to store it there, we only need an ID here
+    // For example: `currentUserId: 57`
     currentUser: {
       id: 57,
       username: "blue_hawk",
