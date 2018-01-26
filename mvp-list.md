@@ -2,29 +2,20 @@
 
 Bluebird, a Twitter clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
 
-### 1. New account creation, login, and guest/demo login
-### 2. A production README
-### 3. Hosting on Heroku
-### 4. Chirps
+### 1. New account creation, login, and guest/demo login (2 days)
+
+### 2. A production README (0.5 days)
+
+### 3. Hosting on Heroku (0.5 days)
+
+### 4. Chirps (2 days)
   + Users can create, view (index and show), and edit chirps
-  + Adequate styling
-  + Smooth, bug-free navigation
-  + Adequate and appropriate seeds to demonstrate the feature
 
-### 5. Likes
+### 5. Likes (2 days)
   + Users can 'like' chirps, the like count is displayed for each chirp
-  + Adequate styling
-  + Smooth, bug-free navigation
-  + Adequate and appropriate seeds to demonstrate the feature
 
-### 6. Dashboard and Profile
+### 6. Dashboard and Profile (1 day)
   + Users have a private dashboard of other user's chirps and a public profile of their own chirps
-  + Adequate styling
-  + Smooth, bug-free navigation
-  + Adequate and appropriate seeds to demonstrate the feature
 
-### 7. Search Users
+### 7. Search Users (1 day)
   + Users search for other users through text to see their profile
-  + Adequate styling
-  + Smooth, bug-free navigation
-  + Adequate and appropriate seeds to demonstrate the feature
