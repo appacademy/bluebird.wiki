@@ -22,8 +22,8 @@
 + `DELETE /api/chirps/:id` - remove a chirp
 
 ### `likes`
-+ `POST /api/likes` - like a chirp
-+ `DELETE /api/likes` - unlike a chirp
++ `POST /api/chirps/:chirp_id/likes` - like a chirp
++ `DELETE /api/chirps/:chirp_id/likes` - unlike a chirp
 
 Note: likes does not include a `GET` route because we will have these routes render the `api/chirps/show.json.jbuilder` view. See [Sample State](sample-state).
 
