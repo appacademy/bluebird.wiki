@@ -35,7 +35,7 @@
   + State: `chirps[:id]`, `users[:id]`
 
 + `ChirpFormContainer` + `ChirpForm`
-  + Route: `/#/chirps/new`
+  + Route: `/#/chirps/new` and `/#/chirps/:chirpId/edit`
   + State:`errors.chirpForm`
 
 ## Session
