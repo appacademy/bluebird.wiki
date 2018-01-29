@@ -21,18 +21,18 @@
   + State: `chirps`, `users`
   + Components:
       + `ChirpIndexItem`
-        + State: `chirps[:id]`, `users[:id]`, `ui`
+        + State: `chirps[:id]`, `users[:id]`
 
 + `ProfileIndexContainer` + `ChirpIndex`
   + Route: `/#/users/:userId`
   + State: `chirps`, `users`
   + Components:
     + `ChirpIndexItem`
-      + State: `chirps[:id]`, `users[:id]`, `ui`
+      + State: `chirps[:id]`, `users[:id]`
 
 + `ChirpShowContainer` + `ChirpShow`
   + Route: `/#/chirps/:chirpId`
-  + State: `chirps[:id]`, `users[:id]`, `ui`
+  + State: `chirps[:id]`, `users[:id]`
 
 + `ChirpFormContainer` + `ChirpForm`
   + Route: `/#/chirps/new`
