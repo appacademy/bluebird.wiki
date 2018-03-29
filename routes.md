@@ -30,6 +30,7 @@ Note: likes does not include a `GET` route because we will have these routes ren
 ---
 
 ## Frontend Routes
++ `/` - splash page
 + `/login`
 + `/signup`
 + `/feed` - chirp feed, homepage
