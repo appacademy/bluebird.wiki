@@ -42,6 +42,11 @@
         id: 25,
         username: "blue_toucan",
         imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      },
+      57: {
+        id: 57,
+        username: "blue_hawk",
+        imgUrl: "https://cdn.pixabay.com/photo/2013/12/29/03/47/hawk-234999_960_720.jpg"
       }
     }
   },
@@ -52,15 +57,6 @@
     login: ["Incorrect username/password combination"],
     chirpForm: ["Chirp body cannot be blank"],
   },
-  session: {
-    // NOTE: This user is not stored in the users slice as well
-    // If we do want to store it there, we only need an ID here
-    // For example: `currentUserId: 57`
-    currentUser: {
-      id: 57,
-      username: "blue_hawk",
-      imgUrl: "https://cdn.pixabay.com/photo/2013/12/29/03/47/hawk-234999_960_720.jpg"
-    }
-  }
+  session: { id: 57 }
 }
 ```
