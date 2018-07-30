@@ -61,4 +61,3 @@ The following routes, defined in `App`, will render components between `NavBar` 
 + `/chirps/:chirpId/edit`
   + `ChirpFormContainer`
     + `ChirpForm`
-  + `ChirpFormContainer`
