@@ -30,11 +30,33 @@ Note: likes does not include a `GET` route because we will have these routes ren
 ---
 
 ## Frontend Routes
-+ `/` - splash page
+Our components are organized as follows:
++ `Root`
+  + `App`
+    + `NavBar`
+    + (main component goes here)
+    + `Footer`
+The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
++ `/`
+  + `Splash`
 + `/login`
+  + `SessionFormContainer`
+    + `SessionForm`
 + `/signup`
-+ `/feed` - chirp feed, homepage
-+ `/users/:userId` - user profile
-+ `/chirps/new` - create a chirp
-+ `/chirps/:chirpId` - chirp show
-+ `/chirps/:chirpId/edit` - update a chirp
+  + `SessionFormContainer`
+    + `SessionForm`
++ `/feed`
+  + `ChirpIndexContainer`
+    + `ChirpIndex`
++ `/users/:userId`
+  + `ProfileIndexContainer` 
+    + `ChirpIndex`
++ `/chirps/new`
+  + `ChirpFormContainer`
+    + `ChirpForm`
++ `/chirps/:chirpId`
+  + `ChirpShowContainer`
++ `/chirps/:chirpId/edit`
+  + `ChirpFormContainer`
+    + `ChirpForm`
+  + `ChirpFormContainer`
