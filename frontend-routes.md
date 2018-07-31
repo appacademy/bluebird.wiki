@@ -19,8 +19,12 @@ The following routes, defined in `App`, will render components between `NavBar` 
 + `/feed`
   + `ChirpIndexContainer`
     + `ChirpIndex`
+  + `ChirpIndexItemContainer`
+    + `ChirpIndexItem`
 + `/users/:userId`
   + `ProfileIndexContainer` 
+    + `ProfileComponent`
+  + `ChirpIndexContainer`
     + `ChirpIndex`
 + `/chirps/new`
   + `ChirpFormContainer`
