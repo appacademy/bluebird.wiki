@@ -7,6 +7,7 @@ Welcome to the bluebird wiki!
 + [MVP list](mvp-list)
 + [Schema](schema)
 + [Sample State](sample-state)
-+ [Routes and components](routes)
++ [Backend routes](backend-routes)
++ [Frontend routes and components](routes)
 
 
