@@ -26,11 +26,14 @@ The following routes, defined in `App`, will render components between `NavBar` 
     + `ProfileComponent`
   + `ChirpIndexContainer`
     + `ChirpIndex`
+  + `ChirpIndexItemContainer`
+    + `ChirpIndexItem`
 + `/chirps/new`
   + `ChirpFormContainer`
     + `ChirpForm`
 + `/chirps/:chirpId`
   + `ChirpShowContainer`
+    + `ChirpShow`
 + `/chirps/:chirpId/edit`
   + `ChirpFormContainer`
     + `ChirpForm`
