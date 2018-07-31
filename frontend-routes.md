@@ -13,8 +13,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
 + `/login`
   + `SessionFormContainer => SessionForm`
 + `/signup`
-  + `SessionFormContainer`
-    + `SessionForm`
+  + `SessionFormContainer` render `SessionForm`
 + `/feed`
   + `ChirpIndexContainer`
     + `ChirpIndex`
