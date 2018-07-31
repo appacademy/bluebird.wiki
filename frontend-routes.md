@@ -11,27 +11,19 @@ The following routes, defined in `App`, will render components between `NavBar` 
 + `/`
   + `Splash`
 + `/login`
-  + `SessionFormContainer => SessionForm`
+  + `SessionForm`
 + `/signup`
-  + `SessionFormContainer` render `SessionForm`
+  + `SessionForm`
 + `/feed`
-  + `ChirpIndexContainer`
-    + `ChirpIndex`
-  + `ChirpIndexItemContainer`
+  + `ChirpIndex`
     + `ChirpIndexItem`
 + `/users/:userId`
-  + `ProfileIndexContainer` 
-    + `ProfileComponent`
-  + `ChirpIndexContainer`
-    + `ChirpIndex`
-  + `ChirpIndexItemContainer`
+  + `ProfileComponent`
+  + `ChirpIndex`
     + `ChirpIndexItem`
 + `/chirps/new`
-  + `ChirpFormContainer`
-    + `ChirpForm`
+  + `ChirpForm`
 + `/chirps/:chirpId`
-  + `ChirpShowContainer`
-    + `ChirpShow`
+  + `ChirpShow`
 + `/chirps/:chirpId/edit`
-  + `ChirpFormContainer`
-    + `ChirpForm`
+  + `ChirpForm`
