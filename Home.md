@@ -8,6 +8,6 @@ Welcome to the bluebird wiki!
 + [Schema](schema)
 + [Sample State](sample-state)
 + [Backend routes](backend-routes)
-+ [Frontend routes and components](routes)
++ [Frontend routes and components](frontend-routes)
 
 
