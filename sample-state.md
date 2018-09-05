@@ -27,13 +27,15 @@
       11: {
         id: 11,
         username: "blue_macaw",
-        chirpIds: [1, 3]
+        authoredChirpIds: [1, 3],
+        likedChirpIds: [1],
         imgUrl: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg"
       },
       25: {
         id: 25,
         username: "blue_toucan",
-        chirpIds: [2]
+        authoredChirpIds: [2],
+        likedChirpIds: [1, 3],
         imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
       }
     }
