@@ -8,28 +8,19 @@
         id: 1,
         body: "bluebirds like blueberries",
         authorId: 11,
+        likerIds: [11, 25]
       },
       2: {
         id: 2,
         body: "bluebirds also like blue potatoes",
-        authorId: 25
+        authorId: 25,
+        likerIds: []
       },
       3: {
         id: 3,
         body: "bluebirds are more like fruit",
-        authorId: 11
-      }
-    },
-    likes: {
-      1: {
-        id: 1,
-        chirpId: 2,
-        userId: 11
-      },
-      2: {
-        id: 2,
-        chirpId: 1,
-        userId: 11
+        authorId: 11,
+        likerIds: [25]
       }
     },
     users: {
