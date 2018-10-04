@@ -29,7 +29,7 @@
         username: "blue_macaw",
         authoredChirpIds: [1, 3],
         likedChirpIds: [1],
-        imgUrl: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg"
+        
       },
       25: {
         id: 25,
