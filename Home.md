@@ -9,6 +9,5 @@ Welcome to the bluebird wiki!
 + [Sample State](sample-state)
 + [Frontend routes and components](frontend-routes)
 + [Backend routes](backend-routes)
-+ [Liz's Fullstack](backend-routes)
 
 
