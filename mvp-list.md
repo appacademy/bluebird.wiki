@@ -26,5 +26,4 @@ Bluebird, a Twitter clone, is a social media application that allows users to pu
   + Users can search for other users through text to see that user's profile
 
 ### 7. Production README (04/13/2018, 0.5 days)
- * this is a new bullet
-   * this is underneath
+
