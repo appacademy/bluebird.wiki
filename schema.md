@@ -1,33 +1,42 @@
-# Database Schema
+# Postgres Database Schema
 
 ## `users`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
-| `name`            | string    | not null                  |
+| `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |         
-| `token_count`     | integer   | not null                  |
-| `crew_id`         | integer   | not null, indexed, unique |
+| `password_digest` | string    | not null                  |
+| `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ foreign key `crew_id` references `crews(id)`
++ index on `username, unique: true`
++ index on `email, unique: true`
++ index on `session_token, unique: true`
   
-## `crews`
+## `chirps`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
+| `body`               | string    | not null                       |
+| `author_id`          | integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
++ `author_id` references `users`
++ index on `author_id`
   
-## `user_settings`
+## `likes`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
-| `location`        | integer   | |
+| `chirp_id`        | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ foreign key `user_id` references `users(id)`  
++ `user_id` references `users`  
 + `chirp_id` references `chirps`
 + index on `[:chirp_id, :user_id], unique: true`
 
