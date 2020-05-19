@@ -13,28 +13,21 @@
 
 + foreign key `crew_id` references `crews(id)`
   
-## `chirps`
+## `crews`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `body`               | string    | not null                       |
-| `author_id`          | integer   | not null, indexed, foreign key |
-| `created_at`         | datetime  | not null                       |
-| `updated_at`         | datetime  | not null                       |
-
-+ `author_id` references `users`
-+ index on `author_id`
   
-## `likes`
+## `user_settings`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
-| `chirp_id`        | integer   | not null, indexed, foreign key |             
+| `location`        | integer   | |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ `user_id` references `users`  
++ foreign key `user_id` references `users(id)`  
 + `chirp_id` references `chirps`
 + index on `[:chirp_id, :user_id], unique: true`
 
