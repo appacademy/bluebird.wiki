@@ -14,6 +14,8 @@
 + index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
++ `has_many chirps`
++ `has_many likes`
   
 ## `chirps`
 | column name          | data type | details                        |
@@ -26,6 +28,7 @@
 
 + `author_id` references `users`
 + index on `author_id`
++ `belongs_to author`
   
 ## `likes`
 | column name       | data type | details                        |
@@ -39,5 +42,7 @@
 + `user_id` references `users`  
 + `chirp_id` references `chirps`
 + index on `[:chirp_id, :user_id], unique: true`
++ `belongs_to chirp`
++ `belongs_to user`
 
 // We don't need a separate index for `chirp_id` or `user_id` because the first index adds it for us.
