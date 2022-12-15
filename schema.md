@@ -3,7 +3,7 @@
 ## `users`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
-| `id`              | integer   | not null, primary key     |
+| `id`              | bigint    | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |         
 | `password_digest` | string    | not null                  |
@@ -20,7 +20,7 @@
 ## `chirps`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
-| `id`                 | integer   | not null, primary key          |
+| `id`                 | bigint    | not null, primary key          |
 | `body`               | string    | not null                       |
 | `author_id`          | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
@@ -33,8 +33,8 @@
 ## `likes`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
-| `id`              | integer   | not null, primary key          |
-| `user_id`         | integer   | not null, indexed, foreign key |
+| `id`              | bigint    | not null, primary key          |
+| `user_id`         | bigint    | not null, indexed, foreign key |
 | `chirp_id`        | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
