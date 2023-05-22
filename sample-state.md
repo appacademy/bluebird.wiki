@@ -21,7 +21,8 @@
     users: {
       11: {
         id: 11,
-        username: "blue_macaw",       
+        username: "blue_macaw",
+        imgUrl: null       
       },
       25: {
         id: 25,
