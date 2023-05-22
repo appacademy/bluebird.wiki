@@ -1,4 +1,4 @@
-
+```js
 {
   entities: {
     chirps: {
@@ -48,3 +48,4 @@
   },
   session: { currentUserId: 25 }
 }
+```
