@@ -44,5 +44,3 @@
 + index on `[:chirp_id, :user_id], unique: true`
 + `belongs_to :chirp`
 + `belongs_to :user`
-
-// We don't need a separate index for `chirp_id` or `user_id` because the first index adds it for us.
