@@ -2,10 +2,10 @@ Welcome to the bluebird wiki!
 
 # Bluebird Design Documents
 
-[Bluebird Live]()
+[Bluebird Live](https://www.google.com)
 
 + [Feature List](feature-list)
 + [Schema](schema)
 + [Sample State](sample-state)
-+ [Frontend routes and components](frontend-routes)
-+ [Backend routes](backend-routes)
++ [Frontend Routes and Components](frontend-routes)
++ [Backend Routes](backend-routes)
