@@ -1,7 +1,7 @@
 # Postgres Database Schema
 
 ## `users`
-| column name       | data type | details                   |
+| **column name**       | **data type** | **details**                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
@@ -18,7 +18,7 @@
 + `has_many :likes`
   
 ## `chirps`
-| column name          | data type | details                        |
+| **column name**       | **data type** | **details**                   |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | bigint    | not null, primary key          |
 | `body`               | string    | not null                       |
@@ -31,7 +31,7 @@
 + `belongs_to :author`
   
 ## `likes`
-| column name       | data type | details                        |
+| **column name**       | **data type** | **details**                   |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
 | `user_id`         | bigint    | not null, indexed, foreign key |
