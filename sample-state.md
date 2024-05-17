@@ -1,6 +1,5 @@
 ```js
 {
-  entities: {
     chirps: {
       1: {
         id: 1,
@@ -36,8 +35,7 @@
            userId: 2,
            chirpId: 1
         }
-    }
-  },
+    },
   ui: {
     loading: true/false,
     modal: true/false
